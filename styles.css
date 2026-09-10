@@ -11,3 +11,31 @@
 @media(max-width:640px){.networks{padding-top:35px}.networks>h2{font-size:25px}.networks-grid{grid-template-columns:1fr;gap:20px}.networks-grid h3{font-size:15px}.networks-grid p{font-size:12px}.networks-grid .network-schools{font-size:13px}.degree h3{font-size:17px}.degree>span{min-width:65px}.experience .place{line-height:1.9}.network-tag{display:inline-block}}
 @media print{.networks{padding-top:18pt;break-inside:avoid}.networks-grid{grid-template-columns:repeat(2,1fr);gap:12pt}.networks>h2{font-size:18pt}.degree h3{font-size:11pt}.network-tag{font-size:8pt}}
 
+
+/* Les diplômes et le contact font partie de la première lecture. */
+.hero{grid-template-columns:1.18fr 1fr;gap:64px;padding-block:52px 58px;align-items:start}
+.hero h1{font-size:66px;margin-bottom:19px}
+.hero h2{font-size:23px;max-width:510px}
+.hero .specialties{max-width:490px;font-size:13px;margin-top:11px}
+.hero-credentials{margin-top:22px;padding:17px 20px;background:var(--ivory);border-left:3px solid var(--green)}
+.hero-credentials .degree{display:block}
+.hero-credentials .degree+.degree{margin-top:15px}
+.hero-credentials .degree h3{font-size:16px;line-height:1.35;margin-bottom:4px}
+.hero-credentials .degree p{font-size:12px;line-height:1.5}
+.hero-actions{margin-top:22px}
+.intro{padding-left:32px;padding-top:5px}
+.intro h3{font-size:30px;line-height:1.2}
+.intro .availability{margin-bottom:27px}
+.intro-contact{display:flex;flex-direction:column;align-items:flex-start;gap:7px;margin-top:25px;padding-top:20px;border-top:1px solid var(--line);font-size:15px;color:var(--green);font-weight:600}
+.intro-contact a{overflow-wrap:anywhere}
+#parcours{border-top:1px solid var(--line);padding-top:50px;padding-bottom:0}
+#parcours .section-heading>p:last-child{max-width:720px}
+.networks{padding-block:38px 55px}
+.networks>h2{font-size:25px;max-width:900px}
+.skill-grid{grid-template-columns:repeat(2,1fr);gap:34px 60px}
+.skill-grid h3{max-width:400px}
+.business-grid p{font-size:15px}
+@media(min-width:1500px){.hero{padding-top:65px}}
+@media(max-width:900px){.hero{gap:30px;padding-block:38px 42px}.hero h1{font-size:51px;letter-spacing:-2px}.hero h2{font-size:20px}.hero-credentials{padding:15px}.hero-credentials .degree h3{font-size:15px}.intro{padding-left:24px}.intro h3{font-size:25px}.skill-grid{gap:30px}.hero-actions{gap:17px}.text-link{font-size:13px}}
+@media(max-width:640px){.hero{grid-template-columns:1fr;gap:29px;padding-block:30px 38px}.hero h1{font-size:54px;margin-bottom:18px}.hero h2{font-size:22px}.hero-credentials{margin-top:19px;padding:16px 18px}.hero-credentials .degree h3{font-size:16px}.intro{padding:23px 0 0;border-left:0}.intro h3{font-size:27px}.intro-contact{margin-top:20px;padding-top:18px}.intro .availability{margin-bottom:20px}#parcours{padding-top:38px}.networks{padding-block:30px 42px}.networks>h2{font-size:24px}.skill-grid{grid-template-columns:1fr;gap:26px}.section-heading h2{font-size:31px}.hero .eyebrow{margin-bottom:16px}}
+@media print{.hero{grid-template-columns:1.1fr 1fr;gap:18pt;padding:0 0 16pt}.hero h1{font-size:28pt}.hero h2{font-size:14pt}.hero-credentials{padding:8pt 10pt;margin-top:10pt}.hero-credentials .degree h3{font-size:10pt}.hero-credentials .degree p{font-size:8pt}.hero-credentials .degree+.degree{margin-top:7pt}.intro{padding-left:16pt}.intro h3{font-size:17pt}.intro-contact{display:flex;margin-top:10pt;padding-top:8pt;font-size:9pt}.networks{padding-block:15pt}.networks>h2{font-size:17pt}#parcours{padding-top:18pt}.skill-grid{grid-template-columns:1fr 1fr;gap:15pt}}

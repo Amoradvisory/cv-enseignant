@@ -2,6 +2,8 @@
 
 Les activités et les diplômes proviennent du parcours communiqué par Amor El Hamrouni. Les liens ci-dessous servent uniquement à vérifier les rattachements institutionnels des établissements.
 
+Les pages provinciales confirment aussi les noms développés de l’Institut d’Enseignement Secondaire Paramédical Provincial (IESPP) à Mons et de l’Institut d’Enseignement Technique Secondaire (IETS) de l’Université du Travail à Charleroi. Les fonctions de ces deux expériences sont présentées comme des postes d’enseignement secondaire ; aucun enseignement universitaire ou cours de soins infirmiers n’a été déduit du nom des écoles.
+
 | Établissement | Réseau et pouvoir organisateur | Référence |
 |---|---|---|
 | ICET, Mouscron-Herseaux | Officiel subventionné communal ; Ville de Mouscron ; CPEONS | [Annuaire CPEONS](https://www.cpeons.be/etablissement/159) |

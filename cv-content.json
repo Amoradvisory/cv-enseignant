@@ -10,7 +10,7 @@
   "availability": "Disponible pour un poste ou un remplacement",
   "url": "https://amoradvisory.github.io/cv-enseignant/",
   "linkedin": "https://www.linkedin.com/in/amor-el-hamrouni",
-  "profile": "Titulaire du certificat d’aptitudes pédagogiques (CAP) et d’un bachelier en marketing, j’ai enseigné dans huit établissements, du général au qualifiant, au spécialisé et à l’alternance. Je relie les notions économiques et commerciales à des situations professionnelles concrètes, avec un cadre structuré, des apprentissages différenciés et un accompagnement vers la qualification.",
+  "profile": "J’ai enseigné dans le secondaire général, qualifiant, spécialisé et en alternance. Ma pratique associe mises en situation professionnelles, accompagnement des stages et des travaux de fin d’études, préparation aux épreuves de qualification et adaptation aux besoins des élèves.",
   "degrees": [
     {
       "short": "Pédagogie",
@@ -23,14 +23,14 @@
       "school": "Haute École de la Communauté française · Mons"
     }
   ],
-  "coreTitle": "Économie, gestion et commerce",
+  "coreTitle": "Économie, gestion et matières commerciales",
   "core": [
     {
       "role": "Enseignant - cours commerciaux et techniques de vente",
       "org": "Institut Communal d’Enseignement Technique (ICET)",
       "place": "Mouscron · site de Herseaux",
       "context": "3e Vente · deuxième degré",
-      "description": "Enseignement de l’accueil client et de l’argumentation par des mises en situation de vente. Conception de séquences, évaluation formative et certificative, suivi des élèves en difficulté d’accrochage.",
+      "description": "Mises en situation d’accueil client et d’argumentation commerciale. Conception de séquences, évaluations formatives et certificatives ; suivi des élèves rencontrant des difficultés d’accrochage scolaire.",
       "network": "Officiel communal · CPEONS",
       "networkSource": "https://www.cpeons.be/etablissement/159"
     },
@@ -39,7 +39,7 @@
       "org": "Athénée Royal de Quiévrain",
       "place": "Quiévrain",
       "context": "Préparation à la qualification",
-      "description": "Structuration des apprentissages comptables. Accompagnement des travaux de fin d’études (TFE), préparation méthodologique aux épreuves de qualification et participation au jury.",
+      "description": "Structuration des apprentissages en comptabilité et en gestion. Accompagnement des travaux de fin d’études (TFE), préparation aux épreuves de qualification et participation au jury.",
       "network": "Officiel organisé · WBE",
       "networkSource": "https://www.arquievrain.be/contact"
     },
@@ -57,7 +57,7 @@
       "org": "Collège de la Lys",
       "place": "Comines",
       "context": "Enseignement général",
-      "description": "Simulations, débats et études de cas réels pour expliquer les mécanismes économiques et développer l’esprit de synthèse, l’argumentation et la citoyenneté économique.",
+      "description": "Simulations, débats et études de cas réels pour expliquer les mécanismes économiques, développer l’argumentation et l’esprit de synthèse.",
       "network": "Libre catholique · SeGEC",
       "networkSource": "https://www.cdlys.be/images/site/VieEcole/Documents/ProjetEducatif_CDLYS_2024.pdf"
     },
@@ -66,56 +66,60 @@
       "org": "CEFA Provincial de Wallonie picarde",
       "place": "Tournai",
       "context": "Enseignement en alternance",
-      "description": "Formation aux compétences métier en lien avec les situations de travail et les attentes des employeurs. Articulation entre les apprentissages en centre et en entreprise ; remobilisation par le concret.",
+      "description": "Enseignement des compétences métier à partir de situations de travail. Articulation des apprentissages en centre et en entreprise ; remobilisation par le concret.",
       "network": "Officiel provincial · CPEONS",
       "networkSource": "https://www.etudierenhainaut.be/cefa-wapi/actualites-3/5044-cefavenir-emmene-les-jeunes-du-cefa-de-leuze-tournai-a-breendonk.html"
     }
   ],
-  "otherTitle": "Enseignement spécialisé et projets pédagogiques",
+  "otherTitle": "Enseignement spécialisé et autres expériences scolaires",
   "other": [
     {
       "role": "Enseignant spécialisé - accompagnement individualisé",
       "org": "École Le Trèfle",
       "place": "Pecq",
-      "context": "Accompagnement individualisé",
+      "context": "Enseignement spécialisé",
       "description": "Adaptation des consignes, des supports et du rythme aux besoins spécifiques des élèves.",
       "network": "Officiel organisé · WBE",
       "networkSource": "https://www.letrefle.be/notre-ecole/"
     },
     {
-      "role": "Enseignant - préparation à la vie active",
-      "org": "IESPP",
+      "role": "Enseignant en 6e technique",
+      "org": "Institut d’Enseignement Secondaire Paramédical Provincial (IESPP)",
       "place": "Mons",
-      "context": "6e technique · section Aspirant en Nursing",
-      "description": "Projets interdisciplinaires axés sur l’autonomie et la rigueur professionnelle. Développement de la communication et de l’esprit critique auprès de futurs soignants.",
+      "context": "Section Aspirant en Nursing · préparation à la vie active",
+      "description": "Projets interdisciplinaires pour développer l’autonomie, la communication et la rigueur professionnelle auprès de futurs soignants.",
       "network": "Officiel provincial · CPEONS",
       "networkSource": "https://www.etudierenhainaut.be/enseignement-secondaire-paramedical-mons.html"
     },
     {
-      "role": "Enseignant - gestion de projet pédagogique",
-      "org": "Université du Travail · IETS",
+      "role": "Enseignant dans le secondaire",
+      "org": "Institut d’Enseignement Technique Secondaire (IETS) · Université du Travail",
       "place": "Charleroi",
-      "context": "Pédagogie active",
-      "description": "Conception de modules interactifs et de productions concrètes pour mettre les élèves en activité, stimuler l’initiative et travailler la résolution de problèmes.",
+      "context": "Pédagogie de projet",
+      "description": "Conception de modules interactifs et de productions concrètes pour mettre les élèves en activité, développer l’initiative et la résolution de problèmes.",
       "network": "Officiel provincial · CPEONS",
       "networkSource": "https://www.etudierenhainaut.be/universite-du-travail-charleroi.html"
     }
   ],
   "skills": [
     {
-      "title": "Structurer les apprentissages",
-      "text": "Construire des séquences alignées sur le référentiel, expliciter les objectifs et évaluer les acquis."
+      "title": "Préparer et faire apprendre",
+      "text": "Construire des séquences selon le référentiel et mettre les élèves en activité : simulations de vente, études de cas et projets d’entreprise."
     },
     {
-      "title": "Accompagner les élèves",
-      "text": "Installer un cadre de travail serein, adapter les supports et proposer une remédiation ciblée."
+      "title": "Évaluer et préparer à la qualification",
+      "text": "Concevoir des évaluations formatives et certificatives, accompagner les TFE et participer aux jurys de qualification."
     },
     {
-      "title": "Contribuer à l’équipe",
+      "title": "Adapter et soutenir les apprentissages",
+      "text": "Différencier les consignes, les supports et le rythme ; proposer une remédiation ciblée aux élèves en difficulté."
+    },
+    {
+      "title": "Travailler avec l’équipe éducative",
       "text": "Participer aux conseils de classe, aux projets interdisciplinaires et au dialogue avec les familles."
     }
   ],
-  "businessIntro": "Une expérience professionnelle qui nourrit les cours et les mises en situation.",
+  "businessIntro": "La comptabilité, la vente et la logistique pratiquées en entreprise et en association apportent des exemples concrets aux cours.",
   "business": [
     {
       "title": "Comptabilité associative",
@@ -123,11 +127,11 @@
     },
     {
       "title": "Vente et relation client",
-      "text": "Vente par téléphone et en face-à-face d’offres de télécommunications et d’énergie ; prospection de professionnels, conseil en assurance vie et rétention client."
+      "text": "Vente par téléphone et en face-à-face dans les télécommunications et l’énergie ; prospection de professionnels, conseil en assurance vie et rétention client."
     },
     {
       "title": "Logistique en grande distribution",
-      "text": "Réception et contrôle des marchandises en hypermarché Carrefour : vérification des références, des bons de livraison et de la conformité des produits reçus."
+      "text": "Réception et contrôle des marchandises en hypermarché Carrefour : références, bons de livraison et conformité des produits reçus."
     }
   ],
   "tools": "Microsoft Office · Teams · Canva",
@@ -153,5 +157,7 @@
       "type": "Libre subventionné confessionnel",
       "schools": "Collège de la Lys · IET Notre-Dame"
     }
-  ]
+  ],
+  "experienceIntro": "Général, qualifiant, spécialisé et alternance · huit établissements. Expériences regroupées par domaines d’enseignement.",
+  "networkSummary": "Wallonie-Bruxelles Enseignement (WBE) ; officiel communal et provincial (CPEONS) ; libre catholique (SeGEC)."
 }
