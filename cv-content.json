@@ -26,7 +26,7 @@
   "coreTitle": "Économie, gestion et commerce",
   "core": [
     {
-      "role": "Cours commerciaux et techniques de vente",
+      "role": "Enseignant - cours commerciaux et techniques de vente",
       "org": "Institut Communal d’Enseignement Technique (ICET)",
       "place": "Mouscron · site de Herseaux",
       "context": "3e Vente · deuxième degré",
@@ -35,7 +35,7 @@
       "networkSource": "https://www.cpeons.be/etablissement/159"
     },
     {
-      "role": "Comptabilité et gestion",
+      "role": "Professeur - comptabilité et gestion",
       "org": "Athénée Royal de Quiévrain",
       "place": "Quiévrain",
       "context": "Préparation à la qualification",
@@ -44,7 +44,7 @@
       "networkSource": "https://www.arquievrain.be/contact"
     },
     {
-      "role": "Gestion et marketing",
+      "role": "Enseignant - gestion et marketing",
       "org": "Institut d’Enseignement Technique Notre-Dame",
       "place": "Charleroi",
       "context": "Projets d’entreprise et stages",
@@ -53,7 +53,7 @@
       "networkSource": "https://enseignement.catholique.be/etablissements/institut-denseignement-technique-notre-dame/"
     },
     {
-      "role": "Sciences économiques",
+      "role": "Enseignant - sciences économiques",
       "org": "Collège de la Lys",
       "place": "Comines",
       "context": "Enseignement général",
@@ -62,7 +62,7 @@
       "networkSource": "https://www.cdlys.be/images/site/VieEcole/Documents/ProjetEducatif_CDLYS_2024.pdf"
     },
     {
-      "role": "Logistique et vente",
+      "role": "Enseignant - logistique et vente",
       "org": "CEFA Provincial de Wallonie picarde",
       "place": "Tournai",
       "context": "Enseignement en alternance",
@@ -71,10 +71,10 @@
       "networkSource": "https://www.etudierenhainaut.be/cefa-wapi/actualites-3/5044-cefavenir-emmene-les-jeunes-du-cefa-de-leuze-tournai-a-breendonk.html"
     }
   ],
-  "otherTitle": "Accompagnement et projets pédagogiques",
+  "otherTitle": "Enseignement spécialisé et projets pédagogiques",
   "other": [
     {
-      "role": "Enseignement spécialisé",
+      "role": "Enseignant spécialisé - accompagnement individualisé",
       "org": "École Le Trèfle",
       "place": "Pecq",
       "context": "Accompagnement individualisé",
@@ -83,7 +83,7 @@
       "networkSource": "https://www.letrefle.be/notre-ecole/"
     },
     {
-      "role": "Préparation à la vie active",
+      "role": "Enseignant - préparation à la vie active",
       "org": "IESPP",
       "place": "Mons",
       "context": "6e technique · section Aspirant en Nursing",
@@ -92,7 +92,7 @@
       "networkSource": "https://www.etudierenhainaut.be/enseignement-secondaire-paramedical-mons.html"
     },
     {
-      "role": "Gestion de projet pédagogique",
+      "role": "Enseignant - gestion de projet pédagogique",
       "org": "Université du Travail · IETS",
       "place": "Charleroi",
       "context": "Pédagogie active",
