@@ -2,7 +2,7 @@
   "name": "Amor El Hamrouni",
   "title": "Enseignant en sciences économiques et commerciales",
   "specialties": "Économie · Comptabilité · Gestion · Vente · Marketing · Logistique",
-  "email": "Wallonie.be@gmail.com",
+  "email": "Enseignant.be@gmail.com",
   "phone": "0487 89 87 93",
   "phoneUri": "+32487898793",
   "location": "Mouscron",
@@ -10,16 +10,16 @@
   "availability": "Disponible pour un poste ou un remplacement",
   "url": "https://amoradvisory.github.io/cv-enseignant/",
   "linkedin": "https://www.linkedin.com/in/amor-el-hamrouni",
-  "profile": "Titulaire du CAP et d’un bachelier en marketing, j’ai enseigné dans huit établissements, du général au technique et qualifiant, au spécialisé et à l’alternance. Je relie les notions économiques et commerciales à des situations professionnelles concrètes. Ma pratique associe un cadre de classe structuré, des apprentissages différenciés et un accompagnement vers la qualification.",
+  "profile": "Titulaire du certificat d’aptitudes pédagogiques (CAP) et d’un bachelier en marketing, j’ai enseigné dans huit établissements, du général au qualifiant, au spécialisé et à l’alternance. Je relie les notions économiques et commerciales à des situations professionnelles concrètes, avec un cadre structuré, des apprentissages différenciés et un accompagnement vers la qualification.",
   "degrees": [
     {
-      "short": "CAP",
-      "title": "Certificat d’aptitudes pédagogiques",
+      "short": "Pédagogie",
+      "title": "Certificat d’aptitudes pédagogiques (CAP)",
       "school": "EAFC de Mouscron"
     },
     {
-      "short": "Bachelier",
-      "title": "Marketing",
+      "short": "Marketing",
+      "title": "Bachelier en marketing",
       "school": "Haute École de la Communauté française · Mons"
     }
   ],
@@ -30,35 +30,45 @@
       "org": "Institut Communal d’Enseignement Technique (ICET)",
       "place": "Mouscron · site de Herseaux",
       "context": "3e Vente · deuxième degré",
-      "description": "Enseignement de l’accueil client et de l’argumentation par des mises en situation de vente. Conception de séquences, évaluation formative et certificative, suivi des élèves en difficulté d’accrochage."
+      "description": "Enseignement de l’accueil client et de l’argumentation par des mises en situation de vente. Conception de séquences, évaluation formative et certificative, suivi des élèves en difficulté d’accrochage.",
+      "network": "Officiel communal · CPEONS",
+      "networkSource": "https://www.cpeons.be/etablissement/159"
     },
     {
       "role": "Comptabilité et gestion",
       "org": "Athénée Royal de Quiévrain",
       "place": "Quiévrain",
       "context": "Préparation à la qualification",
-      "description": "Structuration des apprentissages comptables. Accompagnement des travaux de fin d’études (TFE), préparation méthodologique aux épreuves de qualification et participation au jury."
+      "description": "Structuration des apprentissages comptables. Accompagnement des travaux de fin d’études (TFE), préparation méthodologique aux épreuves de qualification et participation au jury.",
+      "network": "Officiel organisé · WBE",
+      "networkSource": "https://www.arquievrain.be/contact"
     },
     {
       "role": "Gestion et marketing",
-      "org": "Institut Technique Notre-Dame",
+      "org": "Institut d’Enseignement Technique Notre-Dame",
       "place": "Charleroi",
       "context": "Projets d’entreprise et stages",
-      "description": "Encadrement de projets d’entreprise, de l’idée au business plan et à la faisabilité financière. Accompagnement des stages et des TFE ; participation au jury de qualification."
+      "description": "Encadrement de projets d’entreprise, de l’idée au business plan et à la faisabilité financière. Accompagnement des stages et des TFE ; participation au jury de qualification.",
+      "network": "Libre catholique · SeGEC",
+      "networkSource": "https://enseignement.catholique.be/etablissements/institut-denseignement-technique-notre-dame/"
     },
     {
       "role": "Sciences économiques",
       "org": "Collège de la Lys",
       "place": "Comines",
       "context": "Enseignement général",
-      "description": "Simulations, débats et études de cas réels pour expliquer les mécanismes économiques et développer l’esprit de synthèse, l’argumentation et la citoyenneté économique."
+      "description": "Simulations, débats et études de cas réels pour expliquer les mécanismes économiques et développer l’esprit de synthèse, l’argumentation et la citoyenneté économique.",
+      "network": "Libre catholique · SeGEC",
+      "networkSource": "https://www.cdlys.be/images/site/VieEcole/Documents/ProjetEducatif_CDLYS_2024.pdf"
     },
     {
       "role": "Logistique et vente",
-      "org": "CEFA de Tournai",
+      "org": "CEFA Provincial de Wallonie picarde",
       "place": "Tournai",
       "context": "Enseignement en alternance",
-      "description": "Formation aux compétences métier en lien avec les situations de travail et les attentes des employeurs. Articulation entre les apprentissages en centre et en entreprise ; remobilisation par le concret."
+      "description": "Formation aux compétences métier en lien avec les situations de travail et les attentes des employeurs. Articulation entre les apprentissages en centre et en entreprise ; remobilisation par le concret.",
+      "network": "Officiel provincial · CPEONS",
+      "networkSource": "https://www.etudierenhainaut.be/cefa-wapi/actualites-3/5044-cefavenir-emmene-les-jeunes-du-cefa-de-leuze-tournai-a-breendonk.html"
     }
   ],
   "otherTitle": "Accompagnement et projets pédagogiques",
@@ -68,21 +78,27 @@
       "org": "École Le Trèfle",
       "place": "Pecq",
       "context": "Accompagnement individualisé",
-      "description": "Adaptation des consignes, des supports et du rythme aux besoins spécifiques des élèves. Différenciation et concertation avec les équipes paramédicales pour un suivi global."
+      "description": "Adaptation des consignes, des supports et du rythme aux besoins spécifiques des élèves.",
+      "network": "Officiel organisé · WBE",
+      "networkSource": "https://www.letrefle.be/notre-ecole/"
     },
     {
       "role": "Préparation à la vie active",
       "org": "IESPP",
       "place": "Mons",
       "context": "6e technique · section Aspirant en Nursing",
-      "description": "Projets interdisciplinaires axés sur l’autonomie et la rigueur professionnelle. Développement de la communication et de l’esprit critique auprès de futurs soignants."
+      "description": "Projets interdisciplinaires axés sur l’autonomie et la rigueur professionnelle. Développement de la communication et de l’esprit critique auprès de futurs soignants.",
+      "network": "Officiel provincial · CPEONS",
+      "networkSource": "https://www.etudierenhainaut.be/enseignement-secondaire-paramedical-mons.html"
     },
     {
       "role": "Gestion de projet pédagogique",
       "org": "Université du Travail · IETS",
       "place": "Charleroi",
       "context": "Pédagogie active",
-      "description": "Conception de modules interactifs et de productions concrètes pour mettre les élèves en activité, stimuler l’initiative et travailler la résolution de problèmes."
+      "description": "Conception de modules interactifs et de productions concrètes pour mettre les élèves en activité, stimuler l’initiative et travailler la résolution de problèmes.",
+      "network": "Officiel provincial · CPEONS",
+      "networkSource": "https://www.etudierenhainaut.be/universite-du-travail-charleroi.html"
     }
   ],
   "skills": [
@@ -115,5 +131,27 @@
     }
   ],
   "tools": "Microsoft Office · Teams · Canva",
-  "toolsDetail": "Préparation de cours, supports visuels et travail collaboratif."
+  "toolsDetail": "Préparation de cours, supports visuels et travail collaboratif.",
+  "networks": [
+    {
+      "title": "Wallonie-Bruxelles Enseignement (WBE)",
+      "type": "Officiel organisé",
+      "schools": "Athénée Royal de Quiévrain · École Le Trèfle"
+    },
+    {
+      "title": "Enseignement communal · CPEONS",
+      "type": "Officiel subventionné · Ville de Mouscron",
+      "schools": "ICET · Mouscron-Herseaux"
+    },
+    {
+      "title": "Enseignement provincial · CPEONS",
+      "type": "Officiel subventionné · Province de Hainaut",
+      "schools": "IESPP Mons · UT-IETS Charleroi · CEFA Provincial de Wallonie picarde"
+    },
+    {
+      "title": "Enseignement catholique · SeGEC",
+      "type": "Libre subventionné confessionnel",
+      "schools": "Collège de la Lys · IET Notre-Dame"
+    }
+  ]
 }
